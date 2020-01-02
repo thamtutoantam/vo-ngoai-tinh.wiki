@@ -4,9 +4,6 @@ Cách nhận biết vợ ngoại tình thông qua chuyện ấy đôi khi rất 
 
 Cùng Thám tử Toàn Tâm bóc trần những đặc điểm chứng minh vợ bạn đã phản bội bạn qua chuyện ấy, chỉ cần một chút tinh ý là bạn có thể nhận biết được thôi!
 
-Cách nhận biết vợ ngoại tình thông qua chuyện ấy
-
-Dấu hiệu vợ ngoại tình qua chuyện ấy
 ![cách nhận biết vợ ngoại tình thông qua chuyện ấy](https://thamtutoantam.vn/sites/default/files/cach-nhan-biet-vo-ngoai-tinh-thong-qua-chuyen-ay.jpg)
 Tần suất quan hệ giảm mạnh
 Khác với đàn ông có thể lên giường với bất kỳ ai dù chưa có tình cảm gì nhiều, thì người phụ nữ, người vợ chỉ lên giường với người mà họ đã có sự gắn kết nào đó.
@@ -19,8 +16,6 @@ Theo dõi vợ ngoại tình, bạn có thể nhận thấy nếu như khi bì
 Vợ mang mùi lạ
 Mùi cơ thể đặc trưng của mỗi người hầu như khác nhau khi mỗi người có một mùi hương nhận diện riêng.
 ![cách nhận biết vợ ngoại tình thông qua chuyện ấy](https://thamtutoantam.vn/sites/default/files/cach-nhan-biet-vo-ngoai-tinh-thong-qua-chuyen-ay_2.jpg)
-
-cách nhận biết vợ ngoại tình thông qua chuyện ấy?
 
 Vợ bỗng có mùi lạ
 
@@ -36,6 +31,7 @@ Cách nhận biết vợ ngoại tình thông qua chuyện ấy?
 
 Vợ bỗng nhiên muốn điều mới lạ.
 ![cách nhận biết vợ ngoại tình thông qua chuyện ấy](https://thamtutoantam.vn/sites/default/files/cach-nhan-biet-vo-ngoai-tinh-thong-qua-chuyen-ay_3.jpg)
+
 Bỗng nhiên vợ chủ động đòi hỏi những điều chưa bao giờ có có thể là vợ đang muốn “hồi sinh” cuộc sống vợ chồng, song cũng có thể cô ấy đã trải nghiệm sự mới mẻ với người đàn ông khác và cảm thấy mãn nguyện, mong muốn lặp lại điều đó thêm nhiều lần nữa.
 
 Hay khó chịu, cáu kỉnh khi đang “yêu”
